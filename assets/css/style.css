@@ -660,9 +660,8 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 640px; font-s
 .price.price-hidden a { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 17px; font-weight: 700; color: #fff; text-decoration: none; padding: 10px 0; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; transition: letter-spacing .25s; }
 .price.price-hidden a:hover { letter-spacing: .5px; }
 
-/* Ana sayfa marka başlığı: POV STUDIO */
-.hero-brand { display: flex; flex-direction: column; align-items: center; margin: 0 auto 30px; user-select: none; }
-.hero-brand .hb-main { font-family: var(--font-display); font-weight: 800; font-size: clamp(64px, 12vw, 132px); line-height: .9; letter-spacing: .08em; padding-left: .08em; background: linear-gradient(100deg, #c084fc 0%, #a855f7 25%, #6366f1 55%, #3b82f6 75%, #22d3ee 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 28px rgba(168,85,247,.45)); animation: hbShift 8s ease-in-out infinite alternate; }
-.hero-brand .hb-sub { margin-top: 12px; font-family: var(--font-mono); font-size: clamp(12px, 1.6vw, 16px); font-weight: 600; letter-spacing: .9em; padding-left: .9em; color: #e9e7ff; opacity: .9; }
-@keyframes hbShift { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
-@media (prefers-reduced-motion: reduce) { .hero-brand .hb-main { animation: none; } }
+
+/* Logo: POV STUDIO */
+.logo-word b { display: inline-flex; align-items: baseline; white-space: nowrap; }
+.logo-word .lw-studio { font-family: var(--font-display); font-weight: 600; font-size: .62em; letter-spacing: 3px; margin-left: 9px; color: #f2f0ff; -webkit-text-fill-color: #f2f0ff; }
+@media (max-width: 420px) { .logo-word .lw-studio { margin-left: 7px; letter-spacing: 2px; } }

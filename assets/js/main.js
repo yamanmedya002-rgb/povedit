@@ -121,6 +121,7 @@
     resize();
     window.addEventListener('resize', resize);
 
+    var eq = { n: 0 };
     var visible = true;
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(canvas);
@@ -136,17 +137,46 @@
       grad.addColorStop(0.8, 'rgba(59,130,246,.9)');
       grad.addColorStop(1, 'rgba(34,211,238,0)');
 
-      // Ekolayzer çubukları
-      var bars = Math.max(40, Math.floor(W / 14));
-      var bw = W / bars;
+      // Ekolayzer çubukları — müzik çalıyormuş gibi (ritim + spektrum)
+      var bars = Math.max(36, Math.min(110, Math.floor(W / 13)));
+      if (eq.n !== bars) {
+        eq.n = bars; eq.lvl = []; eq.peak = []; eq.vel = []; eq.tgt = []; eq.ph = [];
+        for (var b = 0; b < bars; b++) { eq.lvl.push(0.1); eq.peak.push(0.1); eq.vel.push(0); eq.tgt.push(0.2); eq.ph.push(Math.random() * 6.28); }
+      }
+      var dt = eq.last ? Math.min(64, t - eq.last) : 16; eq.last = t;
+      var k60 = dt / 16.67;
+      var beatMs = 60000 / 118, pos = t / beatMs, beat = Math.floor(pos), ph = pos - beat;
+      var kick = Math.exp(-ph * 7);                                  // her vuruşta bas
+      var snare = (beat % 2 === 1) ? Math.exp(-ph * 9) : 0;          // 2. ve 4. vuruş
+      var hat = Math.exp(-((pos * 2) % 1) * 12);                     // sekizlik hi-hat
+      var phrase = 0.78 + 0.22 * Math.sin(t / (beatMs * 8) * Math.PI); // 2 ölçüde bir yükselip alçalma
+      if (!eq.retarget || t - eq.retarget > 95) {                    // melodi/akor değişimi
+        eq.retarget = t;
+        for (var r = 0; r < bars; r++) if (Math.random() < 0.45) eq.tgt[r] = Math.random();
+      }
+      var bw = W / bars, base = H * 0.66;
       for (var i = 0; i < bars; i++) {
-        var x = i * bw;
-        var n = Math.sin(i * 0.35 + t * 0.0016) * 0.5 + Math.sin(i * 0.13 - t * 0.0011) * 0.35 + Math.sin(i * 0.9 + t * 0.003) * 0.15;
-        var env = Math.sin(Math.PI * (i / bars));
-        var h = Math.max(2, (0.18 + Math.abs(n) * 0.82) * env * H * 0.62);
+        var f = i / (bars - 1);
+        var spec = 0.3 + 0.55 * Math.pow(1 - f, 0.7);                // bas tarafı daha dolu
+        var mel = 0.55 * eq.tgt[i] + 0.45 * (0.5 + 0.5 * Math.sin(t * 0.0042 + eq.ph[i] + i * 0.5));
+        var v = spec * (0.25 + 0.6 * mel) * phrase
+              + kick * Math.pow(1 - f, 2.2) * 0.75
+              + snare * Math.exp(-Math.pow((f - 0.45) / 0.18, 2)) * 0.45
+              + hat * Math.pow(f, 2.5) * 0.35;
+        v = Math.min(1, v);
+        var cur = eq.lvl[i];
+        cur += (v - cur) * (v > cur ? 0.55 : 0.16) * Math.min(2, k60);  // hızlı yüksel, yavaş düş
+        eq.lvl[i] = cur;
+        if (cur >= eq.peak[i]) { eq.peak[i] = cur; eq.vel[i] = 0; }
+        else { eq.vel[i] += 0.0009 * k60; eq.peak[i] = Math.max(cur, eq.peak[i] - eq.vel[i] * k60); }
+        var env = Math.pow(Math.sin(Math.PI * (0.04 + f * 0.92)), 0.55);
+        var h = Math.max(3, cur * env * base);
+        var x = i * bw + bw * 0.2, w = Math.max(2, bw * 0.6);
         ctx.fillStyle = grad;
-        ctx.globalAlpha = 0.18 + env * 0.35;
-        ctx.fillRect(x + bw * 0.25, H - h, bw * 0.5, h);
+        ctx.globalAlpha = 0.22 + env * 0.4;
+        ctx.fillRect(x, H - h, w, h);
+        ctx.globalAlpha = 0.35 + env * 0.5;                          // tepe çizgisi
+        ctx.fillRect(x, H - Math.max(h + 3, eq.peak[i] * env * base + 3), w, 2);
       }
       ctx.globalAlpha = 1;
 
@@ -170,12 +200,12 @@
       ctx.globalAlpha = 1;
     };
 
-    if (reduceMotion) {
-      draw(4000);
-    } else {
-      var loop = function (t) { if (visible && !document.hidden) draw(t); requestAnimationFrame(loop); };
+    var lastFrame = 0, minGap = reduceMotion ? 50 : 0;               // azaltılmış hareket: ~20 fps
+    var loop = function (t) {
+      if (visible && !document.hidden && t - lastFrame >= minGap) { lastFrame = t; draw(t); }
       requestAnimationFrame(loop);
-    }
+    };
+    requestAnimationFrame(loop);
   }
 
   /* ---------- Makale içindekiler: aktif başlık ---------- */

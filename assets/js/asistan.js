@@ -23,10 +23,10 @@
       a: 'Merhaba! 👋 Ben POV Asistan. Şarkı paketleri, fiyatlar, kendi sesinle şarkı ya da sipariş süreci hakkında her şeyi sorabilirsin.' },
 
     { k: ['fiyat', 'ucret', 'kac para', 'ne kadar', 'kac tl', 'paket', 'tl', 'pahali', 'ucuz', 'indirim'],
-      a: 'Üç paketimiz var:<br>• <b>Mini Şarkı — 2.999 ₺</b> (~1 dk, hediye ve sosyal medya için)<br>• <b>Özel Şarkı — 5.999 ₺</b> (3–4 dk tam şarkı, kapak görseli hediye)<br>• <b>Kendi Sesinle — 8.999 ₺</b> (şarkı senin sesinle)<br>Hepsinde söz yazımı, altyapı ve vokal dahil. <a href="paketler.html">Tüm detaylar ve ek hizmetler →</a>' },
+      a: 'Üç paketimiz var:<br>• <b>Mini Şarkı — 9.999 ₺</b> (~1 dk, hediye ve sosyal medya için)<br>• <b>Özel Şarkı — 13.999 ₺</b> (3–4 dk tam şarkı, kapak görseli hediye)<br>• <b>Kendi Sesinle — 16.999 ₺</b> (şarkı senin sesinle)<br>Hepsinde söz yazımı, altyapı ve vokal dahil. <a href="price.html">Fiyat listesi ve ek hizmetler →</a>' },
 
     { k: ['kendi ses', 'kendi sesim', 'sesimle', 'ses kayd', 'ses klon', 'benim sesim', 'sesimi'],
-      a: 'Evet, şarkını <b>kendi sesinle</b> yapabiliriz! 🎙️ Telefonla çekilmiş 1–3 dakikalık temiz bir konuşma ya da mırıldanma kaydı yeterli; şarkı söylemeyi bilmen gerekmez. Bu hizmet <b>Kendi Sesinle (8.999 ₺)</b> paketinde. <a href="nasil-calisir.html#ne-gondermeliyim">Kayıt ipuçları →</a>' },
+      a: 'Evet, şarkını <b>kendi sesinle</b> yapabiliriz! 🎙️ Telefonla çekilmiş 1–3 dakikalık temiz bir konuşma ya da mırıldanma kaydı yeterli; şarkı söylemeyi bilmen gerekmez. Bu hizmet <b>Kendi Sesinle (16.999 ₺)</b> paketinde. <a href="nasil-calisir.html#ne-gondermeliyim">Kayıt ipuçları →</a>' },
 
     { k: ['unlu', 'sanatci sesi', 'sarkici sesi', 'tarkan', 'sezen', 'muslum', 'baskasinin sesi', 'taklit'],
       a: 'Ünlü ya da başka bir kişinin sesini izinsiz taklit etmiyoruz; bu hem etik değil hem de hukuki sorun doğurur. Yapay zeka vokallerimizden birini ya da <b>kendi sesini</b> (veya yazılı izni olan birinin sesini) kullanabiliriz.' },

@@ -13,6 +13,10 @@
    ========================================================================== */
 window.POV_ORNEKLER = [
   // { baslik: "Şarkı adı", tur: "Pop", paket: "Özel Şarkı", dosya: "assets/muzik/ornek.mp3", kapak: "" },
+  { baslik: "Eşşekler Gibi Seviyorum (Yenilenmiş)", tur: "Erol Aykan", paket: "POV Studio", dosya: "assets/muzik/esekler-gibi-seviyorum.mp3", kapak: "" },
+  { baslik: "I Love You Like Donkeys", tur: "Erol Aykan", paket: "POV Studio", dosya: "assets/muzik/i-love-you-like-donkeys.mp3", kapak: "" },
+  { baslik: "Kal Al Kal", tur: "", paket: "POV Studio", dosya: "assets/muzik/kal-al-kal.mp3", kapak: "" },
+  { baslik: "Yanlış", tur: "", paket: "POV Studio", dosya: "assets/muzik/yanlis.mp3", kapak: "" },
 ];
 
 (function () {

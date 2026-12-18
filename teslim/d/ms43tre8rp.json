@@ -1,0 +1,13 @@
+{
+    "musteri":  "Test Bey",
+    "baslik":  "Deneme Şarkısı",
+    "tarih":  "2026-12-18",
+    "dosyalar":  [
+                     {
+                         "ad":  "pov-test-sarki.wav",
+                         "url":  "https://github.com/yamanmedya002-rgb/pov-teslim/releases/download/teslim/ms43tre8rp-pov-test-sarki.wav",
+                         "boyut":  264644
+                     }
+                 ],
+    "ses":  "ms43tre8rp.mp3"
+}

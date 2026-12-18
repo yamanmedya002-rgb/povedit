@@ -18,6 +18,7 @@ window.POV_ORNEKLER = [
   { baslik: "Kal Al Kal", tur: "", paket: "POV Studio", dosya: "assets/muzik/kal-al-kal.mp3", kapak: "" },
   { baslik: "Yanlış", tur: "", paket: "POV Studio", dosya: "assets/muzik/yanlis.mp3", kapak: "" },
   { baslik: "Bak Dostum", tur: "", paket: "POV Studio", dosya: "assets/muzik/bak-dostum.mp3", kapak: "" },
+  { baslik: "Doğru", tur: "", paket: "POV Studio", dosya: "assets/muzik/dogru.mp3", kapak: "" },
 ];
 
 (function () {

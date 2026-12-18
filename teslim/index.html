@@ -317,7 +317,27 @@
      teslim/ses/ klasörüne mp3 koyup burada cümle → dosya adı eşlemesi yapabilirsiniz.
      Örn: 'Şarkınız hazır.': 'sarkiniz-hazir'   →   teslim/ses/sarkiniz-hazir.mp3
      Eşleme yoksa tarayıcının Türkçe sesi kullanılır. */
-  const SES = {};
+  const SES = {
+    'Hoş geldiniz.': 'hosgeldiniz',
+    'Şarkınız hazır.': 'sarkiniz-hazir',
+    'Dosyalarınız hazır.': 'dosyalariniz-hazir',
+    'Dinlemek için “çal”, indirmek için “indir” deyin ya da butonlara dokunun.': 'ipucu-sesli-cal',
+    'İndirmek için butona dokunun ya da bana “indir” deyin.': 'ipucu-sesli',
+    'Dinlemek ya da indirmek için butonlara dokunmanız yeterli.': 'ipucu-buton-cal',
+    'İndirmek için butona dokunmanız yeterli.': 'ipucu-buton',
+    'İndirme başladı, iyi dinlemeler!': 'basladi',
+    'Mikrofon izni verilmedi. Butonlara dokunarak devam edebilirsiniz.': 'mikrofon-izni',
+    'Sizi duyamadım, tekrar dener misiniz?': 'duyamadim',
+    'Şarkınız zaten iniyor.': 'zaten',
+    'Hemen indiriyorum.': 'indiriyorum',
+    'Şarkınızı çalıyorum.': 'caliyorum',
+    'Önizleme açılamadı, indirip dinleyebilirsiniz.': 'onizleme-yok',
+    'Durdurdum.': 'durdurdum',
+    'Rica ederim, iyi dinlemeler.': 'rica',
+    'Aşağıda adım adım anlattım.': 'nerede',
+    'Anlayamadım. “Çal” ya da “İndir” demeniz yeterli.': 'anlamadim',
+    'Ses açık.': 'ses-acik'
+  };
 
   const voicePlayer = new Audio();
   voicePlayer.preload = 'auto';

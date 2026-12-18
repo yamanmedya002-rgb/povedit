@@ -179,7 +179,7 @@
   <div class="gate-logo">
     <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="rgba(139,92,246,.1)" stroke="url(#g1)" stroke-width="2"/><path d="M8 20h3.5l2-5.5 3 12 3-16 3 14 2.8-8 1.7 3.5H32" fill="none" stroke="url(#g1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <b class="grad">POV</b>
-    <small lang="en">AI Music Studio</small>
+    <small lang="en">STUDIO</small>
   </div>
   <div class="gate-hello" id="gateHello">Hoş geldiniz</div>
   <div class="gate-sub" id="gateSub">Şarkınız hazırlanıyor…</div>
@@ -197,7 +197,7 @@
   <header>
     <a href="../index.html" class="logo" aria-label="POV ana sayfa">
       <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="rgba(139,92,246,.1)" stroke="url(#g2)" stroke-width="2"/><path d="M8 20h3.5l2-5.5 3 12 3-16 3 14 2.8-8 1.7 3.5H32" fill="none" stroke="url(#g2)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <b class="grad">POV</b>
+      <b class="grad">POV</b><span lang="en" style="font-family:Unbounded,Sora,sans-serif;font-weight:600;font-size:.8em;letter-spacing:.14em;color:#f2f0ff;margin-left:-2px">STUDIO</span>
     </a>
     <button class="icon-btn" id="soundBtn" aria-label="Sesi aç/kapat" title="Sesi aç/kapat"></button>
   </header>
@@ -225,7 +225,7 @@
   </div>
 
   <footer>
-    <span class="brand">POV · AI MUSIC STUDIO</span>
+    <span class="brand">POV STUDIO · AI MUSIC</span>
     Bizi tercih ettiğiniz için teşekkür ederiz · <a href="https://povedit.com.tr">povedit.com.tr</a><br><a href="https://novedit.com.tr/?utm_source=povedit&utm_medium=referral" target="_blank" rel="noopener" style="display:inline-block;margin-top:14px;padding:10px 18px;border:1px solid rgba(168,85,247,.45);border-radius:999px;color:#e9d5ff;font-size:13px">Şarkına klip mi lazım? NOV Production ↗</a>
   </footer>
 </main>
@@ -624,7 +624,7 @@
     } catch (_) {
       return fail('Şarkı bulunamadı', 'Bağlantının süresi dolmuş veya hatalı olabilir. Lütfen POV ile iletişime geçin.');
     }
-    document.title = `POV · ${data.baslik || 'Şarkın Hazır'}`;
+    document.title = `POV STUDIO · ${data.baslik || 'Şarkın Hazır'}`;
     $('gateHello').textContent = data.musteri ? `Hoş geldiniz, ${data.musteri}` : 'Hoş geldiniz';
     $('gateSub').textContent = data.dosyalar.length > 1 ? `${data.dosyalar.length} dosyanız hazır` : 'Şarkınız hazır';
     $('gateBtn').disabled = false;

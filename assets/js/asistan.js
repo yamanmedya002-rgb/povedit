@@ -11,7 +11,7 @@
   if (window.__povAsistan) return;
   window.__povAsistan = true;
 
-  var WA = '905331400419';
+  var WA = '905331510419';
   var waLink = function (t) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t || 'Merhaba, POV hakkında bilgi almak istiyorum.'); };
   var WA_BTN = function (t, label) {
     return '<a class="pa-wa" href="' + waLink(t) + '" target="_blank" rel="noopener">' + (label || 'WhatsApp\'tan temsilciye yaz') + ' →</a>';
@@ -74,7 +74,7 @@
       a: 'Beste ve vokal üretiminde yapay zeka kullanıyoruz; sözleri yazan, üretimi yönlendiren ve mix-mastering ile son dokunuşu yapan ise ekibimiz. Sonuç, stüdyo kalitesinde sana özel bir şarkı.' },
 
     { k: ['iletisim', 'telefon', 'numara', 'whatsapp', 'temsilci', 'insanla', 'yetkili', 'ara'],
-      a: 'Müşteri temsilcimize her gün 09:00 – 24:00 arasında ulaşabilirsin. 📞 <a href="tel:+905331400419">0533 140 04 19</a><br>' + WA_BTN('Merhaba, POV müşteri temsilcisi ile görüşmek istiyorum.') },
+      a: 'Müşteri temsilcimize her gün 09:00 – 24:00 arasında ulaşabilirsin. 📞 <a href="tel:+905331510419">0533 151 04 19</a><br>' + WA_BTN('Merhaba, POV müşteri temsilcisi ile görüşmek istiyorum.') },
 
     { k: ['tesekkur', 'sagol', 'sag ol', 'eyvallah', 'tamam', 'super', 'harika'],
       a: 'Rica ederim! 💜 Başka bir sorun olursa buradayım. Şarkına başlamak istediğinde <a href="siparis.html">sipariş formu</a> seni bekliyor.' }

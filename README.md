@@ -31,7 +31,7 @@ Ortak dosyalar: `assets/css/style.css` (tüm tasarım), `assets/js/main.js` (ani
 
 ## Sık yapılacak değişiklikler
 
-- **Telefon / WhatsApp:** `0533 140 04 19` ve `905331400419` geçen yerler (HTML dosyaları, `asistan.js`, `teslim/index.html`).
+- **Telefon / WhatsApp:** `0533 151 04 19` ve `905331510419` geçen yerler (HTML dosyaları, `asistan.js`, `teslim/index.html`).
 - **Fiyatlar:** `9.999`, `13.999`, `16.999` geçen yerler — `index.html`, `paketler.html`, `siparis.html` (en alttaki `POV_PAKETLER` satırı dahil), `rehber.html`, `assets/js/asistan.js`.
 - **Renkler:** `assets/css/style.css` en üstteki `:root` bölümü.
 - **Asistan cevapları:** `assets/js/asistan.js` içindeki `BILGI` listesi.

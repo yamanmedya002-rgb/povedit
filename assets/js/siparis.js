@@ -9,7 +9,7 @@
   var form = document.getElementById('wizard');
   if (!form) return;
 
-  var WA = window.POV_WA || '905331400419';
+  var WA = window.POV_WA || '905331510419';
   var PAKETLER = window.POV_PAKETLER || {};
   var steps = form.querySelectorAll('.wz-step');
   var bars = form.querySelectorAll('.wz-progress i');

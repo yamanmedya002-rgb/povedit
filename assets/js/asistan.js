@@ -68,7 +68,7 @@
       a: 'İşletmen için jingle, reklam müziği veya toplu şarkı projelerinde sana özel teklif hazırlıyoruz.<br>' + WA_BTN('Merhaba, kurumsal / jingle projesi için teklif almak istiyorum.', 'Kurumsal teklif iste') },
 
     { k: ['nerede', 'adres', 'sehir', 'yurt disi', 'online', 'gelmem'],
-      a: 'Tüm süreç online ilerliyor; Türkiye\'nin 81 iline ve yurt dışına hizmet veriyoruz. Bir yere gelmene gerek yok. 🌍' },
+      a: 'Merkezimiz Akyazı, Sakarya\'da. Tüm süreç online ilerliyor; Türkiye\'nin 81 iline ve yurt dışına hizmet veriyoruz. Bir yere gelmene gerek yok. 🌍' },
 
     { k: ['yapay zeka', 'ai', 'robot', 'gercek mi', 'insan mi'],
       a: 'Beste ve vokal üretiminde yapay zeka kullanıyoruz; sözleri yazan, üretimi yönlendiren ve mix-mastering ile son dokunuşu yapan ise ekibimiz. Sonuç, stüdyo kalitesinde sana özel bir şarkı.' },

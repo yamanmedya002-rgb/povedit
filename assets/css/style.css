@@ -665,3 +665,15 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 640px; font-s
 .logo-word b { display: inline-flex; align-items: baseline; white-space: nowrap; }
 .logo-word .lw-studio { font-family: var(--font-display); font-weight: 600; font-size: .62em; letter-spacing: 3px; margin-left: 9px; color: #f2f0ff; -webkit-text-fill-color: #f2f0ff; }
 @media (max-width: 420px) { .logo-word .lw-studio { margin-left: 7px; letter-spacing: 2px; } }
+
+/* ---------- Konu sayfaları: görseller ---------- */
+.pov-fig { margin: 6px 0 30px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line-2); }
+.pov-fig.dik { max-width: 440px; }
+.pov-fig img { width: 100%; height: auto; }
+.prose .table-wrap { margin: 6px 0 22px; }
+.prose table.compare { min-width: 0; }
+.prose .compare th, .prose .compare td { text-align: left; }
+.track .cover img { transform: scale(1.7); transform-origin: 50% 62%; }
+.track audio { width: 100%; height: 36px; margin-top: 10px; }
+@media (max-width: 480px) { .track .bar { gap: 1px; } }
+.main-nav a.btn-primary { color: #fff; }

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://povedit.com.tr/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -17,8 +17,14 @@
   </url>
   <url>
     <loc>https://povedit.com.tr/ornekler</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-esekler-gibi-seviyorum.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-i-love-you-like-donkeys.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-kal-al-kal.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-yanlis.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-bak-dostum.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-dogru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://povedit.com.tr/siparis</loc>
@@ -32,7 +38,7 @@
   </url>
   <url>
     <loc>https://povedit.com.tr/rehber</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -64,5 +70,77 @@
     <loc>https://povedit.com.tr/iletisim-politikasi</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/dogum-gunu-sarkisi</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/dogum-gunu-sarkisi-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/dogum-gunu-sarkisi-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/dogum-gunu-sarkisi-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/sevgiliye-ozel-sarki</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sevgiliye-ozel-sarki-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sevgiliye-ozel-sarki-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sevgiliye-ozel-sarki-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/dugun-sarkisi</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/dugun-sarkisi-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/dugun-sarkisi-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/dugun-sarkisi-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/anne-babaya-sarki</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/anne-babaya-sarki-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/anne-babaya-sarki-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/anne-babaya-sarki-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/jingle-yaptirma</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/jingle-yaptirma-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/jingle-yaptirma-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/jingle-yaptirma-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/kendi-sesinle-sarki</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/kendi-sesinle-sarki-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/kendi-sesinle-sarki-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/kendi-sesinle-sarki-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/sarki-sozu-nasil-yazilir</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-sozu-nasil-yazilir-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-sozu-nasil-yazilir-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-sozu-nasil-yazilir-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/sarki-turleri</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-turleri-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-turleri-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-turleri-ornek.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://povedit.com.tr/sarki-yayinlama</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-yayinlama-kapak.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-yayinlama-7-adim.webp</image:loc></image:image>
+    <image:image><image:loc>https://povedit.com.tr/assets/img/sayfa/sarki-yayinlama-ornek.webp</image:loc></image:image>
   </url>
 </urlset>

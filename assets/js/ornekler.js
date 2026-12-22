@@ -13,12 +13,12 @@
    ========================================================================== */
 window.POV_ORNEKLER = [
   // { baslik: "Şarkı adı", tur: "Pop", paket: "Özel Şarkı", dosya: "assets/muzik/ornek.mp3", kapak: "" },
-  { baslik: "Eşşekler Gibi Seviyorum (Yenilenmiş)", tur: "Erol Aykan", paket: "POV Studio", dosya: "assets/muzik/esekler-gibi-seviyorum.mp3", kapak: "" },
-  { baslik: "I Love You Like Donkeys", tur: "Erol Aykan", paket: "POV Studio", dosya: "assets/muzik/i-love-you-like-donkeys.mp3", kapak: "" },
-  { baslik: "Kal Al Kal", tur: "", paket: "POV Studio", dosya: "assets/muzik/kal-al-kal.mp3", kapak: "" },
-  { baslik: "Yanlış", tur: "", paket: "POV Studio", dosya: "assets/muzik/yanlis.mp3", kapak: "" },
-  { baslik: "Bak Dostum", tur: "", paket: "POV Studio", dosya: "assets/muzik/bak-dostum.mp3", kapak: "" },
-  { baslik: "Doğru", tur: "", paket: "POV Studio", dosya: "assets/muzik/dogru.mp3", kapak: "" },
+  { baslik: "Eşşekler Gibi Seviyorum (Yenilenmiş)", tur: "Erol Aykan", paket: "POV Studio", dosya: "assets/muzik/esekler-gibi-seviyorum.mp3", kapak: "assets/img/sayfa/sarki-esekler-gibi-seviyorum.webp" },
+  { baslik: "I Love You Like Donkeys", tur: "Erol Aykan", paket: "POV Studio", dosya: "assets/muzik/i-love-you-like-donkeys.mp3", kapak: "assets/img/sayfa/sarki-i-love-you-like-donkeys.webp" },
+  { baslik: "Kal Al Kal", tur: "", paket: "POV Studio", dosya: "assets/muzik/kal-al-kal.mp3", kapak: "assets/img/sayfa/sarki-kal-al-kal.webp" },
+  { baslik: "Yanlış", tur: "", paket: "POV Studio", dosya: "assets/muzik/yanlis.mp3", kapak: "assets/img/sayfa/sarki-yanlis.webp" },
+  { baslik: "Bak Dostum", tur: "", paket: "POV Studio", dosya: "assets/muzik/bak-dostum.mp3", kapak: "assets/img/sayfa/sarki-bak-dostum.webp" },
+  { baslik: "Doğru", tur: "", paket: "POV Studio", dosya: "assets/muzik/dogru.mp3", kapak: "assets/img/sayfa/sarki-dogru.webp" },
 ];
 
 (function () {
@@ -66,7 +66,7 @@ window.POV_ORNEKLER = [
   list.forEach(function (t, i) {
     var bars = shape(i + 3).map(function (h) { return '<i style="height:' + h + '%"></i>'; }).join('');
     html += '<article class="track reveal visible" data-i="' + i + '">' +
-      '<div class="cover">' + (t.kapak ? '<img src="' + esc(t.kapak) + '" alt="" loading="lazy">' : '') +
+      '<div class="cover">' + (t.kapak ? '<img src="' + esc(t.kapak) + '" width="800" height="800" alt="' + esc(t.baslik) + ' – POV STUDIO şarkı kapağı" loading="lazy">' : '') +
       '<button class="play" type="button" aria-label="' + esc(t.baslik) + ' çal">' + PLAY + '</button></div>' +
       '<div><h3>' + esc(t.baslik) + '</h3><div class="meta">' + esc([t.tur, t.paket].filter(Boolean).join(' · ')) + '</div>' +
       '<div class="bar" role="slider" tabindex="0" aria-label="Şarkı konumu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">' + bars + '</div>' +

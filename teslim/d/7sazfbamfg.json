@@ -1,0 +1,35 @@
+{
+    "musteri":  "Deneme",
+    "baslik":  "Sistem Denemesi",
+    "tarih":  "2026-12-23",
+    "dosyalar":  [
+                     {
+                         "ad":  "deneme-sarki.mp3",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/pov/7sazfbamfg/0",
+                         "boyut":  4732177,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/yamanmedya002-rgb/pov-teslim/releases/download/teslim/7sazfbamfg-deneme-sarki.mp3.p1",
+                                              "boyut":  1000000
+                                          },
+                                          {
+                                              "url":  "https://github.com/yamanmedya002-rgb/pov-teslim/releases/download/teslim/7sazfbamfg-deneme-sarki.mp3.p2",
+                                              "boyut":  1000000
+                                          },
+                                          {
+                                              "url":  "https://github.com/yamanmedya002-rgb/pov-teslim/releases/download/teslim/7sazfbamfg-deneme-sarki.mp3.p3",
+                                              "boyut":  1000000
+                                          },
+                                          {
+                                              "url":  "https://github.com/yamanmedya002-rgb/pov-teslim/releases/download/teslim/7sazfbamfg-deneme-sarki.mp3.p4",
+                                              "boyut":  1000000
+                                          },
+                                          {
+                                              "url":  "https://github.com/yamanmedya002-rgb/pov-teslim/releases/download/teslim/7sazfbamfg-deneme-sarki.mp3.p5",
+                                              "boyut":  732177
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "7sazfbamfg.mp3"
+}
